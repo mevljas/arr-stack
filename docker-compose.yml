@@ -21,7 +21,7 @@ services:
 
   qbittorrent:
     container_name: qbittorrent
-    image: lscr.io/linuxserver/qbittorrent:5.3.1
+    image: lscr.io/linuxserver/qbittorrent:5.3.2
     networks:               
       - mynetwork           
     environment:
@@ -40,7 +40,7 @@ services:
 
   radarr:
     container_name: radarr
-    image: lscr.io/linuxserver/radarr:7.0.3
+    image: lscr.io/linuxserver/radarr:7.1.2
     networks:
       - mynetwork   
     environment:
@@ -72,7 +72,7 @@ services:
 
   prowlarr:
     container_name: prowlarr
-    image: linuxserver/prowlarr:3.1.0
+    image: linuxserver/prowlarr:3.2.1
     networks:               
       - mynetwork           
     environment:
